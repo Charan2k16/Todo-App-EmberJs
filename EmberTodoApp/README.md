@@ -56,3 +56,10 @@ ember_todo_practice/
 - Handlebars templates
 - Modern CSS with CSS variables
 
+## Output 
+
+<img width="2976" height="1660" alt="image" src="https://github.com/user-attachments/assets/838261ef-58ba-4536-8b7a-7e45287b0811" />
+
+<img width="2976" height="1660" alt="image" src="https://github.com/user-attachments/assets/ecded9fc-0d4d-4394-a866-be19f336d89f" />
+
+
